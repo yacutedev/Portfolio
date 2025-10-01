@@ -1,0 +1,117 @@
+/* Базовые переменные */
+:root{--bg:#e9edf5;--ink:#0d0f18;--muted:#6d7590;--win:#ffffff;--vio:#6a5acd;--yellow:#ffdd30;--purple:#d79bc9;--blue:#5561a5}
+
+html,body{margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans","Apple Color Emoji","Segoe UI Emoji";line-height:1.45}
+
+/* Верхняя панель */
+.titlebar{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;background:#fff;border-bottom:2px solid #dfe4f2;margin-bottom:20px;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.titlebar .dots span{display:inline-block;width:10px;height:10px;border-radius:50%;background:#ff6b6b;margin-right:6px}
+.titlebar .dots span:nth-child(2){background:#ffd93b}
+.titlebar .dots span:nth-child(3){background:#6bcB77}
+.titlebar .title{font-weight:800;letter-spacing:.02em}
+.titlebar .actions{display:flex;align-items:center;gap:8px}
+#lang-toggle{width:auto;height:auto;padding:4px 10px;font-size:12px;line-height:1;border-radius:6px}
+
+.layout{padding:0 16px}
+.layout{position:relative}
+
+/* Общие элементы окон */
+.window{background:var(--win);border:3px solid #1e2337;border-radius:10px;box-shadow:0 10px 30px rgba(20,25,60,.15);overflow:hidden}
+.window.draggable{position:absolute;left:0;top:0}
+.window__head{cursor:move}
+.window.dragging{box-shadow:0 16px 50px rgba(20,25,60,.28)}
+
+/* Контролы окна */
+.window__controls{position:absolute;top:6px;right:6px;display:flex;gap:6px;z-index:3}
+.win-btn{width:18px;height:18px;display:inline-flex;align-items:center;justify-content:center;border:2px solid #1e2337;border-radius:4px;background:#fff;color:#1e2337;font-weight:800;line-height:1;cursor:pointer;user-select:none}
+.win-btn:hover{background:#1e2337;color:#fff}
+.window.minimized .window__body{display:none}
+.window.minimized .window__head{display:flex !important}
+.window__head{display:flex;align-items:center;justify-content:space-between;padding:10px 14px;background:#f2f4fb;border-bottom:3px solid #1e2337}
+.window__head.small{padding:8px 12px}
+.window__head .head__url{font-weight:700;text-decoration:underline;cursor:default}
+.window__head.purple{background:#f2e8f4;border-bottom-color:#3b2e4c}
+.window__head.hidden{display:none}
+.window__body{padding:18px}
+
+.block__title{font-family:"Press Start 2P",monospace;font-size:20px;letter-spacing:1px;margin-bottom:14px}
+
+/* Hero */
+.hero{margin-bottom:20px;border-color:#1e2337;background:var(--blue)}
+.hero .window__head{background:#e6e9f6}
+.hero__content{display:flex;gap:24px;background:var(--blue);padding:24px;color:#fff;min-height:240px}
+.hero__left{flex:1}
+.hero__right{width:280px;display:flex;justify-content:flex-end;align-items:center}
+.photo{width:240px;height:240px;background:#222 url('photo.jpg') center/cover no-repeat;border:6px solid #2c345e;border-radius:12px}
+.name{margin:0 0 16px}
+.name__last{display:block;font-family:"Press Start 2P",monospace;font-size:28px;letter-spacing:2px}
+.subtitle{margin:6px 0 14px;color:#e9eeff;opacity:.9}
+.contacts{list-style:none;margin:0;padding:0}
+.contacts li{margin:6px 0;color:#dfe6ff}
+
+/* Макет колонок */
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.col .window{margin-bottom:28px}
+
+/* Skills */
+.skills__grid{display:grid;grid-template-columns:1fr;gap:16px;padding:16px}
+.skills__block{background:#fff;border:2px dashed #222;border-radius:10px;padding:16px}
+.skills .block__title{margin:0 0 12px}
+.badges{display:flex;gap:16px;list-style:none;margin:8px 0 0;padding:0;flex-wrap:wrap;row-gap:12px}
+.badges li{display:flex;flex-direction:column;align-items:center;min-width:56px}
+.badges span{display:inline-flex;width:54px;height:54px;border:3px solid #222;border-radius:50%;align-items:center;justify-content:center;background:#fff;font-weight:800}
+.badges small{margin-top:6px;color:var(--muted)}
+.lang{list-style:none;margin:0;padding:0}
+.lang li{margin:6px 0}
+
+/* Activities */
+.activities{background:#f2d6e6}
+.activities p{margin:0 0 10px}
+
+/* Experience */
+.experience.yellow{background:var(--yellow)}
+.experience .window__body{padding:22px}
+.experience h3{margin:8px 0 8px}
+
+/* Education */
+.education .timeline{list-style:none;margin:0;padding:0}
+.education .timeline li{display:flex;align-items:center;gap:12px;margin:10px 0}
+.education .time{display:inline-block;background:#eef2ff;border:2px solid #222;padding:6px 8px;border-radius:8px;font-weight:700}
+
+.footer-window .social-links{display:flex;flex-direction:column;gap:12px}
+.footer-window .link{text-decoration:none;color:#2a2f55;border:2px solid #2a2f55;padding:8px 12px;border-radius:8px;background:#fff;display:flex;align-items:center;gap:8px;transition:all 0.2s ease}
+.footer-window .link:hover{background:#2a2f55;color:#fff;transform:translateY(-2px);box-shadow:0 4px 12px rgba(42,47,85,0.3)}
+.social-icon{font-size:18px}
+
+/* Адаптив */
+@media (max-width: 900px){
+  .columns{grid-template-columns:1fr}
+  .hero__content{flex-direction:column}
+  .hero__right{width:auto;justify-content:flex-start}
+  .photo{width:200px;height:200px}
+  .col .window{margin-bottom:18px}
+}
+
+@media (max-width: 700px){
+  .titlebar{padding:8px 12px}
+  .hero__content{padding:16px}
+  .name__last{font-size:22px}
+  .window{border-width:2px;border-radius:8px}
+  .window__head{padding:8px 10px}
+  .window__body{padding:14px}
+  .window__controls{top:4px;right:4px}
+  .win-btn{width:24px;height:24px;border-radius:6px}
+  .photo{width:180px;height:180px}
+}
+
+@media (max-width: 480px){
+  .layout{padding:0 10px}
+  .badges{gap:12px}
+  .badges span{width:42px;height:42px}
+  .education .timeline li{gap:8px}
+  .education .time{padding:4px 6px}
+  .photo{width:160px;height:160px}
+}
+
+ 

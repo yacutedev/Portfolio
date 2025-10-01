@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyResume — Eva Egorova</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+  <div class="desktop">
+    <header class="titlebar">
+      <div class="dots">
+        <span></span><span></span><span></span>
+      </div>
+      <div class="title" data-i18n="title_app">MYRESUME</div>
+      <div class="actions">
+        <button id="lang-toggle" aria-label="Switch language" class="win-btn" style="position:static">EN</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="window hero">
+        <div class="window__controls">
+          <button class="win-btn" data-action="minmax" title="Свернуть/развернуть" aria-label="Свернуть или развернуть окно">–</button>
+        </div>
+        <div class="window__head">
+          <div class="head__url">www.aboutme.com</div>
+          <div class="head__icons"></div>
+        </div>
+        <div class="hero__content">
+          <div class="hero__left">
+            <h1 class="name">
+              <span class="name__last" data-i18n="name">ЕВА</span>
+            </h1>
+            <div class="subtitle" data-i18n="role_title">Middle Full‑stack Developer</div>
+            <ul class="contacts">
+              <li>+79802123421</li>
+              <li>yacutedev@gmail.com</li>
+            </ul>
+          </div>
+          <div class="hero__right">
+            <div class="photo" aria-label="Фото"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="columns">
+        <div class="col left">
+          <div class="window skills">
+            <div class="window__controls">
+              <button class="win-btn" data-action="minmax" title="Свернуть/развернуть" aria-label="Свернуть или развернуть окно">–</button>
+            </div>
+            <div class="window__head small">
+              <div class="head__url" >www.skills.com</div>
+            </div>
+            <div class="skills__grid">
+              <div class="skills__block">
+                              <div class="block__title" data-i18n="skills_title">НАВЫКИ</div>
+              <ul class="badges">
+                <li><span>JS</span><small data-i18n="skill_js">JavaScript</small></li>
+                <li><span>Py</span><small data-i18n="skill_py">Python</small></li>
+                <li><span>Re</span><small data-i18n="skill_re">React</small></li>
+                <li><span>HT</span><small data-i18n="skill_html">HTML</small></li>
+                <li><span>CS</span><small data-i18n="skill_css">CSS</small></li>
+                <li><span>ND</span><small data-i18n="skill_node">Node.js</small></li>
+              </ul>
+              </div>
+              <div class="skills__block">
+                <div class="block__title">Languages</div>
+                <ul class="lang">
+                  <li><b>RUSSIAN</b> — C2</li>
+                  <li><b>ENGLISH</b> — B1</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="window activities">
+            <div class="window__controls">
+              <button class="win-btn" data-action="minmax" title="Свернуть/развернуть" aria-label="Свернуть или развернуть окно">–</button>
+            </div>
+            <div class="window__head small purple">
+              <div class="head__url" >www.activities.com</div>
+            </div>
+            <div class="window__body">
+              <div class="block__title" data-i18n="activities_title">АКТИВНОСТИ</div>
+              <p data-i18n="act_p1">Участвую в хакатонах и конкурсах по программированию. Разрабатываю проекты для университета и участвую в студенческих IT-мероприятиях.</p>
+              <p data-i18n="act_p2">В университете активно участвую в технических проектах и помогаю с разработкой веб-приложений для различных мероприятий.</p>
+              <p data-i18n="act_p3">Также участие в проекте «Наукометрия»: парсинг данных с помощью Selenium, страницы для отображения данных из БД на Яндекс.Картах, аналитика данных, сложные SQL‑запросы.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col right">
+          <div class="window experience yellow">
+            <div class="window__controls">
+              <button class="win-btn" data-action="minmax" title="Свернуть/развернуть" aria-label="Свернуть или развернуть окно">–</button>
+            </div>
+            <div class="window__head small">
+              <div class="head__url">www.experience.com</div>
+            </div>
+            <div class="window__body">
+              <div class="block__title" data-i18n="experience_title">ОПЫТ</div>
+              <h3 data-i18n="exp_role">Middle Full‑stack Developer</h3>
+              <p data-i18n="exp_current">Июнь 2024 — наст. время: руковожу небольшой командой разработчиков; бэкенд/фронтенд, поддержка и развитие софта для проектировщиков, фикса багов.</p>
+              <p data-i18n="exp_bimup">Октябрь 2023 — наст. время (Bimup): плагины для Autodesk Revit, доработка RCM, интеграции с ELMA365, VPN‑менеджер и телеметрия, Telegram‑боты для ELMA365 и Яндекс.Трекера.</p>
+              <p data-i18n="exp_qastudio">Январь 2023 — Октябрь 2023 (QA Studio): Telegram‑боты, админки на Flask, парсинг данных, проектирование БД и сложные SQL‑запросы.</p>
+              <p data-i18n="exp_teacher">Май 2023 — Июль 2023: преподаватель программирования (Python, Pascal, Java, Scratch, JS).</p>
+            </div>
+          </div>
+
+          <div class="window education">
+            <div class="window__controls">
+              <button class="win-btn" data-action="minmax" title="Свернуть/развернуть" aria-label="Свернуть или развернуть окно">–</button>
+            </div>
+            <div class="window__head small">
+              <div class="head__url" >www.education.com</div>
+            </div>
+            <div class="window__body">
+              <div class="block__title" data-i18n="educ_title">ОБУЧЕНИЕ</div>
+              <ul class="timeline">
+                <li><span class="time">2021-2025</span> <span data-i18n="edu_desc1">Финансовый университет при Правительстве РФ, Прикладная информатика</span></li>
+                <li><span class="time">2025-2027</span> <span data-i18n="edu_masters_faculty">Финансовый университет при Правительстве РФ, Программирование интелектуальных роботов</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="window footer-window">
+        <div class="window__controls">
+          <button class="win-btn" data-action="minmax" title="Свернуть/развернуть" aria-label="Свернуть или развернуть окно">–</button>
+        </div>
+        <div class="window__head small">
+          <div class="head__url" >www.contacts.com</div>
+        </div>
+        <div class="window__body footer-body">
+          <div class="social-links">
+            <a class="link" href="https://t.me/eva_egorova" target="_blank" rel="noreferrer">
+              <span class="social-icon">📱</span> @eva_egorova
+            </a>
+            <a class="link" href="https://github.com/yacutedev" target="_blank" rel="noreferrer">
+              <span class="social-icon">🐙</span> @yacutedev
+            </a>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="static/app.js"></script>
+</body>
+</html>
+
+
